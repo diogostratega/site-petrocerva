@@ -64,7 +64,7 @@ body::before {
   align-items: flex-start;
   transition: transform var(--transicao-entrada);
 }
-.carrossel__slide { flex: 0 0 100%; min-width: 0; }
+.carrossel__slide, .carrossel__slide-extra { flex: 0 0 100%; min-width: 0; }
 .slide__figura { display: block; width: 100%; cursor: zoom-in; }
 .slide__figura img {
   display: block;

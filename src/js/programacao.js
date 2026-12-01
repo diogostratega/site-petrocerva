@@ -11,7 +11,7 @@ document.documentElement.classList.add("js");
 
   var viewport = raiz.querySelector(".carrossel__viewport");
   var trilho = raiz.querySelector(".carrossel__trilho");
-  var slides = Array.prototype.slice.call(raiz.querySelectorAll(".carrossel__slide"));
+  var slides = Array.prototype.slice.call(raiz.querySelectorAll(".carrossel__slide, .carrossel__slide-extra"));
   var abas = Array.prototype.slice.call(raiz.querySelectorAll(".carrossel__tab"));
   var btnAnterior = raiz.querySelector("[data-anterior]");
   var btnProximo = raiz.querySelector("[data-proximo]");
@@ -20,7 +20,7 @@ document.documentElement.classList.add("js");
   var total = slides.length;
   if (!viewport || !trilho || total === 0) return;
 
-  var NOMES = { sexta: "Sexta-feira", sabado: "Sábado", domingo: "Domingo" };
+  var NOMES = { quinta: "Quinta-feira", sexta: "Sexta-feira", sabado: "Sábado", domingo: "Domingo" };
 
   var indice = 0;
   var arrastando = false;

@@ -73,7 +73,8 @@
   <main class="prog" data-carrossel aria-label="Programação da semana">
     <h1 class="visualmente-oculto">Programação da semana</h1>
     <div class="prog__controles" role="group" aria-label="Escolher o dia">
-      <button type="button" class="carrossel__tab carrossel__tab--ativa" data-dia="sexta" aria-pressed="true">Sexta</button>
+      <button type="button" class="carrossel__tab carrossel__tab--ativa" data-dia="quinta" aria-pressed="true">Quinta</button>
+      <button type="button" class="carrossel__tab" data-dia="sexta" aria-pressed="false">Sexta</button>
       <button type="button" class="carrossel__tab" data-dia="sabado" aria-pressed="false">Sábado</button>
       <button type="button" class="carrossel__tab" data-dia="domingo" aria-pressed="false">Domingo</button>
     </div>
@@ -85,23 +86,54 @@
         <div class="carrossel__viewport" id="carrossel-viewport">
           <ul class="carrossel__trilho">
 
-            <li class="carrossel__slide" data-dia="sexta" role="group" aria-roledescription="slide"
-              aria-label="1 de 3" aria-hidden="false">
+            <li class="carrossel__slide-extra" data-dia="quinta" role="group" aria-roledescription="slide"
+              aria-label="1 de 4" aria-hidden="false">
               <button type="button" class="slide__figura" data-ampliar aria-haspopup="dialog">
-                <img src="src/img/programacao-sex.webp"
-                  alt="Cartaz do Forrozão com Paulinha Nunes, sexta-feira 27 de novembro às 20h30 no Petrocerva Gastrobar"
+                <img src="src/img/programacao-qui.webp"
+                  alt="Cartaz da Quinta das Confras com Ygor Andrade, quinta-feira 3 de dezembro às 19h00 no Petrocerva Gastrobar"
                   width="1080" height="1440" draggable="false" fetchpriority="high" decoding="async">
               </button>
               <div class="slide__info">
-                <p class="slide__dia">Sexta-feira · 27 de novembro</p>
-                <p class="slide__evento">FORROZÃO</p>
-                <p class="slide__artista">Paulinha Nunes</p>
+                <p class="slide__dia">Quinta-feira · 3 de dezembro</p>
+                <p class="slide__evento">QUINTA DAS CONFRAS</p>
+                <p class="slide__artista">Ygor Andrade</p>
+                <div class="slide__meta">
+                  <p class="slide__horario">19h00</p>
+                  <span class="slide__tema">Música ao vivo · Couvert artístico</span>
+                </div>
+                <a class="slide__cta"
+                  href="https://wa.me/5581981782875?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Quinta%20das%20Confras%20com%20Ygor%20Andrade%20na%20quinta%2C%2003%2F12%2F2026%2C%20na%20Petrocerva."
+                  target="_blank" rel="noopener noreferrer" aria-label="Mais Informações pelo WhatsApp (abre em nova aba)">
+                  <svg class="slide__cta-icone" width="20" height="20" viewBox="0 0 32 32" aria-hidden="true">
+                    <path
+                      d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.6.8 5 2.1 7L3 29l6.7-2.3c1.9 1 4.1 1.6 6.3 1.6 7 0 12.7-5.6 12.7-12.5S23 3 16 3Zm0 22.7c-2 0-3.9-.5-5.5-1.5l-.4-.2-4 1.3 1.3-3.9-.3-.4a10.2 10.2 0 0 1-1.6-5.5c0-5.7 4.7-10.3 10.5-10.3s10.5 4.6 10.5 10.3S21.8 25.7 16 25.7Z"
+                      fill="currentColor" />
+                    <path
+                      d="M21.4 18.3c-.3-.1-1.7-.9-2-1s-.5-.1-.6.1-.6.9-.7 1-.3.1-.6 0a8.5 8.5 0 0 1-2.5-1.5 9.2 9.2 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.4v-.4c0-.1-.6-1.5-.8-2s-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3s-.9.9-.9 2.2.9 2.6 1.1 2.7c.1.2 1.9 3 4.7 4.1.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3s.2-1.2.2-1.3-.2-.2-.5-.3Z"
+                      fill="currentColor" />
+                  </svg>
+                  <span>Mais Informações <small>no WhatsApp</small></span>
+                </a>
+              </div>
+            </li>
+
+            <li class="carrossel__slide" data-dia="sexta" role="group" aria-roledescription="slide"
+              aria-label="2 de 4" aria-hidden="true">
+              <button type="button" class="slide__figura" data-ampliar aria-haspopup="dialog">
+                <img src="src/img/programacao-sex.webp"
+                  alt="Cartaz do Sextou com Rick Silva, sexta-feira 4 de dezembro às 20h30 no Petrocerva Gastrobar"
+                  width="1080" height="1440" draggable="false" loading="lazy" decoding="async">
+              </button>
+              <div class="slide__info">
+                <p class="slide__dia">Sexta-feira · 4 de dezembro</p>
+                <p class="slide__evento">SEXTOU</p>
+                <p class="slide__artista">Rick Silva</p>
                 <div class="slide__meta">
                   <p class="slide__horario">20h30</p>
                   <span class="slide__tema">Música ao vivo</span>
                 </div>
                 <a class="slide__cta"
-                  href="https://wa.me/5581981782875?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Forroz%C3%A3o%20com%20Paulinha%20Nunes%20na%20sexta%2C%2027%2F11%2F2026%2C%20na%20Petrocerva."
+                  href="https://wa.me/5581981782875?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Sextou%20com%20Rick%20Silva%20na%20sexta%2C%2004%2F12%2F2026%2C%20na%20Petrocerva."
                   target="_blank" rel="noopener noreferrer" aria-label="Mais Informações pelo WhatsApp (abre em nova aba)">
                   <svg class="slide__cta-icone" width="20" height="20" viewBox="0 0 32 32" aria-hidden="true">
                     <path
@@ -117,22 +149,22 @@
             </li>
 
             <li class="carrossel__slide" data-dia="sabado" role="group" aria-roledescription="slide"
-              aria-label="2 de 3" aria-hidden="true">
+              aria-label="3 de 4" aria-hidden="true">
               <button type="button" class="slide__figura" data-ampliar aria-haspopup="dialog">
                 <img src="src/img/programacao-sab.webp"
-                  alt="Cartaz do Vibezinha com Léo Vibe, sábado 28 de novembro às 20h30 no Petrocerva Gastrobar"
+                  alt="Cartaz do Revoada da Belly com Belly Luna, sábado 5 de dezembro às 20h30 no Petrocerva Gastrobar"
                   width="1080" height="1440" draggable="false" loading="lazy" decoding="async">
               </button>
               <div class="slide__info">
-                <p class="slide__dia">Sábado · 28 de novembro</p>
-                <p class="slide__evento">VIBEZINHA</p>
-                <p class="slide__artista">Léo Vibe</p>
+                <p class="slide__dia">Sábado · 5 de dezembro</p>
+                <p class="slide__evento">REVOADA DA BELLY</p>
+                <p class="slide__artista">Belly Luna</p>
                 <div class="slide__meta">
                   <p class="slide__horario">20h30</p>
                   <span class="slide__tema">Música ao vivo</span>
                 </div>
                 <a class="slide__cta"
-                  href="https://wa.me/5581981782875?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Vibezinha%20com%20L%C3%A9o%20Vibe%20no%20s%C3%A1bado%2C%2028%2F11%2F2026%2C%20na%20Petrocerva."
+                  href="https://wa.me/5581981782875?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Revoada%20da%20Belly%20com%20Belly%20Luna%20no%20s%C3%A1bado%2C%2005%2F12%2F2026%2C%20na%20Petrocerva."
                   target="_blank" rel="noopener noreferrer" aria-label="Mais Informações pelo WhatsApp (abre em nova aba)">
                   <svg class="slide__cta-icone" width="20" height="20" viewBox="0 0 32 32" aria-hidden="true">
                     <path
@@ -148,22 +180,22 @@
             </li>
 
             <li class="carrossel__slide" data-dia="domingo" role="group" aria-roledescription="slide"
-              aria-label="3 de 3" aria-hidden="true">
+              aria-label="4 de 4" aria-hidden="true">
               <button type="button" class="slide__figura" data-ampliar aria-haspopup="dialog">
                 <img src="src/img/programacao-dom.webp"
-                  alt="Cartaz do Pagodeou com Samba pra Boteco, domingo 29 de novembro às 18h30 no Petrocerva Gastrobar"
+                  alt="Cartaz do Pagodeou com TH Guedes, domingo 6 de dezembro às 18h30 no Petrocerva Gastrobar"
                   width="1080" height="1440" draggable="false" loading="lazy" decoding="async">
               </button>
               <div class="slide__info">
-                <p class="slide__dia">Domingo · 29 de novembro</p>
+                <p class="slide__dia">Domingo · 6 de dezembro</p>
                 <p class="slide__evento">PAGODEOU</p>
-                <p class="slide__artista">Samba pra Boteco</p>
+                <p class="slide__artista">TH Guedes</p>
                 <div class="slide__meta">
                   <p class="slide__horario">18h30</p>
                   <span class="slide__tema">Pagode</span>
                 </div>
                 <a class="slide__cta"
-                  href="https://wa.me/5581981782875?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Pagodeou%20com%20Samba%20pra%20Boteco%20no%20domingo%2C%2029%2F11%2F2026%2C%20na%20Petrocerva."
+                  href="https://wa.me/5581981782875?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Pagodeou%20com%20TH%20Guedes%20no%20domingo%2C%2006%2F12%2F2026%2C%20na%20Petrocerva."
                   target="_blank" rel="noopener noreferrer" aria-label="Mais Informações pelo WhatsApp (abre em nova aba)">
                   <svg class="slide__cta-icone" width="20" height="20" viewBox="0 0 32 32" aria-hidden="true">
                     <path

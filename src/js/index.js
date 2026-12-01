@@ -245,6 +245,7 @@ function inicializarCarrosselProgramacao() {
     if (anunciar) {
       const diaAtivo = slidesDaProgramacao[indiceAtual].dataset.dia;
       const nomesDosDias = {
+        quinta: "Quinta-feira",
         sexta: "Sexta-feira",
         sabado: "Sábado",
         domingo: "Domingo",
